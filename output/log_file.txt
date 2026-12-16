@@ -1,8 +1,6 @@
-2026-12-16 18:59:47.726885: Preliminaries complete. Initiating ETL process
-2026-12-16 18:59:48.891880: 'Step 1: Extraction Completed!
-2026-12-16 18:59:48.896307: Step2: Transformation Completed
-2026-12-16 18:59:48.898128: Data saved to CSV file
-2026-12-16 18:59:48.912686: Data loaded to Database as a table, Executing queries
-2026-12-16 18:59:48.913277: process completed!
-2026-12-16 18:59:48.914193: process completed!
-2026-12-16 18:59:48.914693: process completed!
+2026-12-16 19:25:06.417091: Preliminaries complete. Initiating ETL process
+2026-12-16 19:25:10.183023: 'Step 1: Extraction Completed!
+2026-12-16 19:25:10.187959: Step2: Transformation Completed
+2026-12-16 19:25:10.189999: Data saved to CSV file
+2026-12-16 19:25:10.204908: Data loaded to Database as a table, Executing queries
+2026-12-16 19:25:10.205529: process completed!
